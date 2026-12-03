@@ -40,11 +40,13 @@
 
 
 ## Output:
-<img width="1902" height="910" alt="Screenshot 2026-12-03 204524" src="https://github.com/user-attachments/assets/93b44ed7-6661-4d4a-9817-9a647b780936" />
+<img width="1907" height="915" alt="Screenshot 2026-12-03 213057" src="https://github.com/user-attachments/assets/946f6b71-66a5-4d0f-812a-41d78b4bcada" />
+<img width="1907" height="920" alt="Screenshot 2026-12-03 213128" src="https://github.com/user-attachments/assets/dbd5bdde-575b-4d7c-89bc-41b34f99267c" />
+<img width="1917" height="912" alt="Screenshot 2026-12-03 213147" src="https://github.com/user-attachments/assets/31a58fba-4884-47b3-a446-1d75869b9900" />
+<img width="1907" height="917" alt="Screenshot 2026-12-03 213208" src="https://github.com/user-attachments/assets/3e9574e7-f501-40e1-8a91-6ded695a316d" />
+<img width="1912" height="917" alt="Screenshot 2026-12-03 213224" src="https://github.com/user-attachments/assets/f93716df-6477-4693-8a77-ab7fe5ff89b4" />
+<img width="1906" height="918" alt="Screenshot 2026-12-03 213237" src="https://github.com/user-attachments/assets/a15103a1-02e4-4ab4-ac3c-75ac474527c0" />
 
-<img width="1910" height="910" alt="Screenshot 2026-12-03 204558" src="https://github.com/user-attachments/assets/d291c11a-1445-449c-837e-9d373b8746a1" />
-
-<img width="1916" height="901" alt="Screenshot 2026-12-03 204619" src="https://github.com/user-attachments/assets/d3d98651-43e5-4a64-bab1-1a2e29b45366" />
 
 
 ### Name: KHANISHK D N
