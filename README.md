@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 03-12-2006
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -38,15 +38,17 @@
 ### ●	Select the options of process of pre-processing in the sequence in which they are shown.
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
-## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1902" height="910" alt="Screenshot 2026-12-03 204524" src="https://github.com/user-attachments/assets/93b44ed7-6661-4d4a-9817-9a647b780936" />
 
-### Name:
-### Register Number:
+<img width="1910" height="910" alt="Screenshot 2026-12-03 204558" src="https://github.com/user-attachments/assets/d291c11a-1445-449c-837e-9d373b8746a1" />
+
+<img width="1916" height="901" alt="Screenshot 2026-12-03 204619" src="https://github.com/user-attachments/assets/d3d98651-43e5-4a64-bab1-1a2e29b45366" />
+
+
+### Name: KHANISHK D N
+### Register Number: 26001955
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
